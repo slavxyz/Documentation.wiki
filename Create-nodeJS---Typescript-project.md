@@ -114,8 +114,9 @@ example of package.json
 }
 ```
 
-After all is ready, then compile it(parse to js);
-npm tsc
-node dist/index.js
+After all is ready, then compile it(parse to js):
+
+*npm tsc
+*node dist/index.js
 
 
