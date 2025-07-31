@@ -14,7 +14,7 @@ Welcome to the nodeJS wiki!
 4. Create tsconfig.json
 * npx tsc --init
 
-```js
+``` js
 {
   "compilerOptions": {
     "target": "ES2020",
@@ -27,6 +27,46 @@ Welcome to the nodeJS wiki!
   "include": ["src"]
 }
 ```
+
+"compilerOptions"
+This section tells the TypeScript compiler (tsc) how to compile your code.
+
+"target": "ES2020"
+Sets the JavaScript version that TypeScript should compile to.
+ES2020 enables modern JS features like optional chaining, nullish coalescing, and more.
+Output JS will be compatible with environments that support ES2020.
+
+"module": "CommonJS"
+Specifies the module system to use in the compiled output.
+CommonJS is used by Node.js (require()/module.exports).
+Suitable for Node.js backends.
+
+"rootDir": "src"
+Tells TypeScript where your TypeScript source files live.
+All your .ts files should be inside the src/ folder.
+🔹 "outDir": "dist"
+Tells TypeScript to put all compiled .js files in the dist/ folder.
+
+This separates source code (src) from output code (dist).
+
+"strict": true
+Enables all strict type-checking options.
+Improves safety, catches bugs earlier.
+Includes options like noImplicitAny, strictNullChecks, etc.
+
+"esModuleInterop": true
+Allows default imports from modules that use CommonJS.
+
+Lets you do:
+import express from 'express';
+
+Instead of:
+import * as express from 'express';
+
+"include": ["src"]
+Tells TypeScript to only compile files inside the src/ folder.
+Prevents tsc from trying to compile unnecessary files (e.g., node_modules or configs).
+
 
 5. Create directory of basic stricture
 * mkdir src
