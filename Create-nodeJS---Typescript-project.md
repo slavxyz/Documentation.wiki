@@ -9,10 +9,10 @@ Welcome to the nodeJS wiki!
 * npm init -y
 
 3. Install dependency
-* npm install typescript ts-node @types/node –save-dev
+* npm install typescript ts-node @types/node --save-dev
 
 4. Create tsconfig.json
-* npm tsc –init
+* npx tsc --init
 
 ```js
 {
